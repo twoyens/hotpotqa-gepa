@@ -33,3 +33,4 @@ The recorded environment also used PyTorch 2.14.0, Transformers 5.20.2, Tokenize
 - [HotpotQA dataset and processed Wikipedia corpus](https://hotpotqa.github.io/)
 - [GEPA paper](https://arxiv.org/abs/2507.19457) and [GEPA reproduction artifact](https://github.com/gepa-ai/gepa-artifact)
 - [Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B)
+- [Third-party notices](THIRD_PARTY_NOTICES.md)
